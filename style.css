@@ -1,0 +1,876 @@
+/* ==========================
+   MONAC STEEL CRAFT LTD
+   Professional Website Style
+========================== */
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* Top Bar */
+
+.top-bar{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+}
+
+/* Navigation */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#ffffff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    color:#D4AF37;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#111;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#D4AF37;
+    border-bottom:3px solid #D4AF37;
+    padding-bottom:8px;
+    transition:0.3s;
+}
+
+/* Hero Section */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("../images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:68px;
+
+    font-weight:700;
+    color:#fff;
+    text-shadow:4px 4px 10px rgba(0,0,0,.5);
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.hero-content p{
+    font-size:20px;
+    max-width:800px;
+    margin:auto;
+    margin-bottom:35px;
+    line-height:1.8;
+}
+
+/* Buttons */
+
+.btn,
+.btn-secondary{
+    display:inline-block;
+    padding:15px 35px;
+    margin:10px;
+    border-radius:5px;
+    text-decoration:none;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.btn{
+    background:#D4AF37;
+    color:#111;
+}
+
+.btn:hover{
+    background:#c09d2b;
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:#111;
+    transform:translateY(-3px);
+}
+/* ==========================
+   ABOUT SECTION
+========================== */
+
+.about{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:100px 8%;
+    background:#fff;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h2{
+    font-size:40px;
+    color:#111;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+/* ==========================
+   SERVICES SECTION
+========================== */
+
+.services{
+    padding:100px 8%;
+    background:#f8f9fa;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#111;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#666;
+    font-size:18px;
+}
+
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:#fff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+    border-top:5px solid #D4AF37;
+}
+
+.service-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 35px rgba(0,0,0,.2);
+}
+
+.service-card h3{
+    color:#111;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.service-card p{
+    color:#555;
+    line-height:1.8;
+}
+/* ==========================
+   WHY CHOOSE US
+========================== */
+
+.why-us{
+    padding:100px 8%;
+    background:#111;
+    color:#fff;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.why-box{
+    background:#1f1f1f;
+    padding:30px;
+    border-left:5px solid #D4AF37;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.why-box:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 35px rgba(0,0,0,.2);
+}
+
+.why-box h3{
+    margin-bottom:15px;
+    color:#D4AF37;
+}
+
+.why-box p{
+    line-height:1.7;
+}
+/* ==========================
+   FEATURED PROJECTS
+========================== */
+
+.projects{
+    padding:100px 8%;
+    background:#ffffff;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 35px rgba(0,0,0,.2);
+}
+
+.project-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.project-card h3{
+    padding:20px;
+    text-align:center;
+}
+/* ==========================
+   STATISTICS SECTION
+========================== */
+
+.stats{
+    background:#111;
+    color:#fff;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    padding:80px 8%;
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:48px;
+    color:#D4AF37;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    font-size:18px;
+}
+/* TESTIMONIALS */
+
+.testimonials{
+padding:100px 8%;
+background:#f8f9fa;
+}
+
+.testimonial-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.testimonial-card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.testimonial-card h4{
+margin-top:20px;
+color:#D4AF37;
+}
+.testimonial-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 35px rgba(0,0,0,.2);
+    transition:0.3s;
+}
+/* QUOTE */
+
+.quote{
+padding:100px 8%;
+background:white;
+}
+
+.quote form{
+max-width:800px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.quote input,
+.quote select,
+.quote textarea{
+padding:15px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:16px;
+}
+
+.quote button{
+border:none;
+cursor:pointer;
+}
+/* CONTACT */
+
+.contact{
+padding:100px 8%;
+background:#f8f9fa;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:40px;
+}
+/* FOOTER */
+
+footer{
+
+background:#111;
+
+color:white;
+
+text-align:center;
+
+padding:40px 20px;
+
+}
+
+footer h2{
+
+color:#D4AF37;
+
+margin-bottom:15px;
+
+}
+
+footer p{
+
+margin:10px 0;
+
+}
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 992px){
+
+    .navbar{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+        margin-top:20px;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .about{
+        flex-direction:column;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .services-container,
+    .projects-grid,
+    .testimonial-container,
+    .why-container,
+    .stats{
+        grid-template-columns:1fr;
+    }
+}
+
+@media (max-width:576px){
+
+    .hero-content h1{
+        font-size:32px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .btn,
+    .btn-secondary{
+        display:block;
+        margin:15px auto;
+        width:220px;
+        text-align:center;
+    }
+
+    .logo h2{
+        font-size:22px;
+        text-align:center;
+    }
+}
+/* LOGO */
+
+.logo img{
+    height:70px;
+    width:auto;
+}
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:#fff;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:bold;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+    z-index:1000;
+    transition:.3s;
+}
+
+.whatsapp:hover{
+    background:#1EBE5D;
+    transform:scale(1.08);
+}
+/* ==========================
+ADMIN LOGIN
+========================== */
+
+.login-page{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#f4f4f4;
+
+}
+
+.login-box{
+
+background:white;
+
+padding:50px;
+
+width:420px;
+
+border-radius:12px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+text-align:center;
+
+}
+
+.login-logo{
+
+width:120px;
+
+margin-bottom:20px;
+
+}
+
+.login-box input{
+
+width:100%;
+
+padding:15px;
+
+margin:15px 0;
+
+border:1px solid #ccc;
+
+border-radius:6px;
+
+font-size:16px;
+
+}
+
+.login-box button{
+
+width:100%;
+
+}
+
+.login-footer{
+
+margin-top:20px;
+
+color:#777;
+
+font-size:14px;
+
+}
+/* ==========================
+ADMIN DASHBOARD
+========================== */
+
+.dashboard{
+display:flex;
+min-height:100vh;
+}
+
+.sidebar{
+width:260px;
+background:#111;
+color:#fff;
+padding:25px;
+}
+
+.sidebar-logo{
+text-align:center;
+margin-bottom:30px;
+}
+
+.sidebar-logo img{
+width:80px;
+margin-bottom:10px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar ul li{
+margin:18px 0;
+}
+
+.sidebar ul li a{
+color:#fff;
+text-decoration:none;
+font-size:17px;
+display:block;
+padding:10px;
+border-radius:6px;
+transition:.3s;
+}
+
+.sidebar ul li a:hover{
+background:#D4AF37;
+color:#111;
+}
+
+.main-content{
+flex:1;
+padding:40px;
+background:#f5f5f5;
+}
+
+.dashboard-cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin:30px 0;
+}
+
+.dashboard-card{
+background:#fff;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.dashboard-card h2{
+font-size:32px;
+color:#D4AF37;
+margin-bottom:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:#fff;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+table th,
+table td{
+padding:15px;
+border:1px solid #ddd;
+text-align:left;
+}
+
+table th{
+background:#111;
+color:#fff;
+}
+/* ==========================
+CUSTOMERS
+========================== */
+
+.customer-actions{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin:25px 0;
+
+gap:20px;
+
+}
+
+.customer-actions input{
+
+width:300px;
+
+padding:12px;
+
+border:1px solid #ccc;
+
+border-radius:6px;
+
+font-size:16px;
+
+}
+
+.btn-small{
+
+background:#D4AF37;
+
+color:white;
+
+border:none;
+
+padding:8px 14px;
+
+border-radius:5px;
+
+cursor:pointer;
+
+margin-right:5px;
+
+}
+
+.btn-small:hover{
+
+background:#b89428;
+
+}
+
+.btn-danger{
+
+background:#dc3545;
+
+color:white;
+
+border:none;
+
+padding:8px 14px;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+.btn-danger:hover{
+
+background:#bb2d3b;
+
+}
+/* ==========================
+QUOTATIONS
+========================== */
+
+.quote-form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+margin-bottom:40px;
+
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea{
+
+padding:15px;
+
+font-size:16px;
+
+border:1px solid #ccc;
+
+border-radius:6px;
+
+}
+
+.quote-form button{
+
+width:250px;
+
+}
+/* ==========================
+POS
+========================== */
+
+.pos-container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:30px;
+
+margin-top:30px;
+
+}
+
+.pos-left,
+.pos-right{
+
+background:white;
+
+padding:25px;
+
+border-radius:10px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+}
+
+.pos-right h2,
+.pos-left h2{
+
+margin-bottom:20px;
+
+}
+
+@media(max-width:768px){
+
+.pos-container{
+
+grid-template-columns:1fr;
+
+}
+
+}/* ==========================
+INVENTORY
+========================== */
+
+table{
+margin-top:20px;
+}
+
+table td{
+vertical-align:middle;
+}
+
+.customer-actions{
+flex-wrap:wrap;
+}
+
+.customer-actions .btn{
+white-space:nowrap;
+}
